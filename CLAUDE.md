@@ -27,7 +27,6 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - **核心規則速查** - 5 條快速記憶原則
 - **個性與靈魂** - 強調寫作要有人味，不只是去除 AI 痕跡
 - **快速檢查清單** - 8 項交付前檢查點
-- **品質評分系統** - 5 維度 50 分評分
 
 ## 修改原則
 
