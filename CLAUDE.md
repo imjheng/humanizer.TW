@@ -51,8 +51,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ```bash
 # 方法一：npx（推薦）
-npx skills add yelban/humanizer.TW
+npx skills add imjheng/humanizer.TW
 
 # 方法二：git clone
-git clone https://github.com/yelban/humanizer.TW.git ~/.claude/skills/humanizer-tw
+git clone https://github.com/imjheng/humanizer.TW.git ~/.claude/skills/humanizer-tw
 ```

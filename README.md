@@ -24,19 +24,19 @@ Humanizer-tw 是一個用於去除中文文字中 AI 生成痕跡的工具，針
 ### 方法一：npx skills 安裝（推薦）
 
 ```bash
-npx skills add yelban/humanizer.TW
+npx skills add imjheng/humanizer.TW
 ```
 
 ### 方法二：Git 克隆
 
 ```bash
-git clone https://github.com/yelban/humanizer.TW.git ~/.claude/skills/humanizer-tw
+git clone https://github.com/imjheng/humanizer.TW.git ~/.claude/skills/humanizer-tw
 ```
 
 或直接用預設目錄名：
 
 ```bash
-git clone https://github.com/yelban/humanizer.TW.git ~/.claude/skills/humanizer.TW
+git clone https://github.com/imjheng/humanizer.TW.git ~/.claude/skills/humanizer.TW
 ```
 
 兩種都能用 `/humanizer-tw` 觸發。

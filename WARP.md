@@ -33,9 +33,9 @@
 
 ```bash
 mkdir -p ~/.claude/skills
-git clone https://github.com/yelban/humanizer.TW.git ~/.claude/skills/humanizer-tw
+git clone https://github.com/imjheng/humanizer.TW.git ~/.claude/skills/humanizer-tw
 # 或
-git clone https://github.com/yelban/humanizer.TW.git ~/.claude/skills/humanizer.TW
+git clone https://github.com/imjheng/humanizer.TW.git ~/.claude/skills/humanizer.TW
 ```
 
 手動安裝/更新：
